@@ -1,12 +1,12 @@
 ![OCT Viewer — Sweat duct analysis in 3D OCT scans](docs/cover.jpg)
 
-## Download OCT Viewer v0.17.0
+## Download OCT Viewer v0.18.0
 
 | Download | What you need | How to start |
 | --- | --- | --- |
-| **[Mac app](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.17.0/OCT-Viewer-v0.17.0-build176-macOS-Apple-Silicon.zip)** | Apple silicon, macOS 14.4 or later | Extract the ZIP and move **OCT Viewer.app** to Applications. |
-| **[Windows app](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.17.0/OCT-Viewer-v0.17.0-Windows-x64.zip)** | Windows x64 with OpenGL | Extract the whole ZIP to a short local path and double-click **OCT Viewer.exe**. |
-| **[Python script](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.17.0/OCT_Viewer.py)** | Python 3.12 with the [desktop dependencies](docs/guide.md#python-script) | Run `python OCT_Viewer.py` or use `--demo` to explore a synthetic scan. |
+| **[Mac app](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.18.0/OCT-Viewer-v0.18.0-build180-macOS-Apple-Silicon.zip)** | Apple silicon, macOS 14.4 or later | Extract the ZIP and move **OCT Viewer.app** to Applications. |
+| **[Windows app](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.18.0/OCT-Viewer-v0.18.0-Windows-x64.zip)** | Windows x64 with OpenGL | Extract the whole ZIP to a short local path and double-click **OCT Viewer.exe**. |
+| **[Python script](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.18.0/OCT_Viewer.py)** | Python 3.12 with the [desktop dependencies](docs/guide.md#python-script) | Run `python OCT_Viewer.py` or use `--demo` to explore a synthetic scan. |
 
 No GitHub account is required. Both desktop ZIPs include Python. Keep the extracted app and its runtime together. The Mac build is unnotarized and the Windows launcher is unsigned. [First launch and verification](docs/guide.md#first-launch) · [User guide](docs/guide.md) · [How detection works](docs/algorithms.md) · [Latest release](https://github.com/ahaidar10/oct-viewer-downloads/releases/latest)
 

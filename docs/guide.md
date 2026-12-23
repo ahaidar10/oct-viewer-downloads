@@ -8,28 +8,28 @@ Choose the download for your platform. No GitHub sign-in is needed. Both desktop
 
 ### Mac
 
-1. Download the [Apple silicon ZIP](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.17.0/OCT-Viewer-v0.17.0-build176-macOS-Apple-Silicon.zip) on macOS 14.4 or later. Double-click to extract and drag **OCT Viewer.app** into Applications. Keep the app bundle intact.
-2. Build 176 is ad hoc signed and has no Apple notarization. If macOS cannot verify the app, verify your download and decide whether you trust its source. See [Apple's first-launch guidance](https://support.apple.com/en-us/102445). On managed computers, check with your administrator.
+1. Download the [Apple silicon ZIP](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.18.0/OCT-Viewer-v0.18.0-build180-macOS-Apple-Silicon.zip) on macOS 14.4 or later. Double-click to extract and drag **OCT Viewer.app** into Applications. Keep the app bundle intact.
+2. Build 180 is ad hoc signed and has no Apple notarization. If macOS cannot verify the app, verify your download and decide whether you trust its source. See [Apple's first-launch guidance](https://support.apple.com/en-us/102445). On managed computers, check with your administrator.
 
 Verify the original download in Terminal and compare the hash with the one on the [release page](https://github.com/ahaidar10/oct-viewer-downloads/releases/latest).
 
 ```sh
-shasum -a 256 ~/Downloads/OCT-Viewer-v0.17.0-build176-macOS-Apple-Silicon.zip
+shasum -a 256 ~/Downloads/OCT-Viewer-v0.18.0-build180-macOS-Apple-Silicon.zip
 ```
 
 ### Windows
 
-1. Download the [Windows x64 ZIP](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.17.0/OCT-Viewer-v0.17.0-Windows-x64.zip). Use **Extract All** and choose a short, local location. Long folder paths can cause extraction errors.
+1. Download the [Windows x64 ZIP](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.18.0/OCT-Viewer-v0.18.0-Windows-x64.zip). Use **Extract All** and choose a short, local location. Long folder paths can cause extraction errors.
 2. Open the extracted **OCT Viewer** folder and double-click **OCT Viewer.exe**. Keep the adjacent **runtime** folder in place. A separate Python installation is unnecessary.
 3. The executable is unsigned. Windows or an administrator may block it. Verify the ZIP against the [release checksum](https://github.com/ahaidar10/oct-viewer-downloads/releases/latest) in PowerShell. Stop if the hash differs, a malware alert appears or your administrator disallows it.
 
 ```powershell
-Get-FileHash "$HOME\Downloads\OCT-Viewer-v0.17.0-Windows-x64.zip" -Algorithm SHA256
+Get-FileHash "$HOME\Downloads\OCT-Viewer-v0.18.0-Windows-x64.zip" -Algorithm SHA256
 ```
 
 ### Python script
 
-[Download OCT_Viewer.py](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.17.0/OCT_Viewer.py) into a fresh folder. The script includes the detector, comparison window, exports, icon and a demo generator. It needs Python 3.12 and the packages listed below.
+[Download OCT_Viewer.py](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.18.0/OCT_Viewer.py) into a fresh folder. The script includes the detector, comparison window, exports, icon and a demo generator. It needs Python 3.12 and the packages listed below.
 
 If you already use **uv**, the following command reads the package list at the top of the script and provisions an isolated environment. First use can download Python and packages.
 

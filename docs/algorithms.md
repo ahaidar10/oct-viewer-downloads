@@ -68,7 +68,7 @@ The viewer maps the measured samples back to the native volume. Occupied length 
 
 ## Python entry point
 
-Save [OCT_Viewer.py](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.17.0/OCT_Viewer.py) next to your own script and run the following from that folder.
+Save [OCT_Viewer.py](https://github.com/ahaidar10/oct-viewer-downloads/releases/download/v0.18.0/OCT_Viewer.py) next to your own script and run the following from that folder.
 
 ```python
 from pathlib import Path
