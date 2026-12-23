@@ -2,7 +2,9 @@
 
 [Home](../README.md) · [Using the viewer](guide.md) · [Compare detections](guide.md#compare-detections)
 
-**v0.17.0 · Build 176.** The three desktop methods start with the same scan calibration and the same list of candidate columns. Each method decides which columns to keep. The last step combines nearby accepted columns into the groups shown in the report.
+**v0.18.0 · Build 180.** The three desktop methods start with the same scan calibration and the same list of candidate columns. Each method decides which columns to keep. The last step combines nearby accepted columns into the groups shown in the report.
+
+In [batch analysis](batch.md), each scan is calibrated independently. All three methods use the same per-scan proposals and grouping rules as the desktop. No thresholds are learned across participants. The detection rules are unchanged from v0.17.0.
 
 ## Why a visible spot can go unmarked
 

@@ -12,6 +12,14 @@ No GitHub account is required. Both desktop ZIPs include Python. Keep the extrac
 
 **Try it without a scan.** Download the Python script and run `python OCT_Viewer.py --demo` in a prepared environment. The demo generates a temporary volume on your computer. Open **Inspect → Compare detections → Changes only** to inspect a difference between methods. [Python setup](docs/guide.md#python-script)
 
+## Batch analysis
+
+Choose **Panels → Batch Analysis** to process participant folders with Original, Adaptive and Merged. Check filename suggestions and palm assignments, track progress and pause after a scan. Open completed scans in separate 3D windows or explore the results in Excel, CSV and SQLite.
+
+[Start a batch and review metadata](docs/batch.md) · [Understand the exported tables](docs/batch.md#results) · [Restore a closed panel](docs/batch.md#reopen-and-resize-windows)
+
+Keep the private batch database on an unsynced local drive. It includes file paths and identifiers. Automatic counts require independent review.
+
 ## From a scan to a count
 
 Open a processed Thorlabs 3D `.oct` file. The viewer finds candidate sweat ducts, reconstructs their measured locations and links the 3D view to three cross-sections. Select a candidate by its CSV number to inspect the signal behind the count.

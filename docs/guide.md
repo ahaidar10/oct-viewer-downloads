@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Detection rules](algorithms.md) · [All current downloads](https://github.com/ahaidar10/oct-viewer-downloads/releases/latest)
 
+[Batch analysis, exports and restoring panels](batch.md)
+
 ## First launch
 
 Choose the download for your platform. No GitHub sign-in is needed. Both desktop ZIPs include a Python runtime. Use the app links above. GitHub’s automatic source archives for this page contain documentation only. The viewer needs a graphical desktop with OpenGL. Automatic reports can contain sensitive images and source paths. Check whether your Desktop is synced before opening study data.
